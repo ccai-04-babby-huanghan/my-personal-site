@@ -1,0 +1,59 @@
+<!-- home/templates/home/index.html -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人主页</title>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            background: #f5f7fa;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        p {
+            color: #7f8c8d;
+            line-height: 1.6;
+        }
+        .links a {
+            display: inline-block;
+            margin: 10px;
+            color: #3498db;
+            text-decoration: none;
+        }
+        .links a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>你好，我是幽梦 👋</h1>
+        <p>一名热爱编程的探索者<br>正在学习 Python 和 Web 开发</p>
+        
+        <div class="links">
+            <a href="https://github.com/yourname" target="_blank">GitHub</a>
+            <a href="mailto:you@example.com">邮箱</a>
+            <a href="/admin/" target="_blank">管理后台</a>
+        </div>
+    </div>
+</body>
+</html>
